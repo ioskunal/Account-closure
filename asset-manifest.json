@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/account-closure-flow/static/css/main.e6c13ad2.css",
+    "main.js": "/account-closure-flow/static/js/main.056f2c71.js",
+    "index.html": "/account-closure-flow/index.html",
+    "main.e6c13ad2.css.map": "/account-closure-flow/static/css/main.e6c13ad2.css.map",
+    "main.056f2c71.js.map": "/account-closure-flow/static/js/main.056f2c71.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.056f2c71.js"
+  ]
+}
